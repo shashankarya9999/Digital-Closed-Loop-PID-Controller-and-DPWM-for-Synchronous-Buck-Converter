@@ -1,7 +1,6 @@
 # Digital-Closed-Loop-PID-Controller-and-DPWM-for-Synchronous-Buck-Converter
 
-An closed-loop digital voltage-mode controller written in Verilog HDL for a synchronous DC-DC buck converter. It implements a discrete PID compensator, a clock divider, a 64-step digital soft-start reference generator, and a counter-comparator Digital Pulse Width Modulator (DPWM) with Forced Continuous Conduction Mode (`FCCM`) support.
-
+An closed-loop digital voltage-mode controller written in Verilog HDL for a synchronous DC-DC buck converter. It implements a discrete PID compensator, a clock divider, a 64-step digital soft-start reference generator, and a counter-comparator Digital Pulse Width Modulator (DPWM).
 #### Block Diagram:
 
 <img width="1605" height="547" alt="image" src="https://github.com/user-attachments/assets/cee4e443-9e54-4454-b400-70da3771ed27" />
