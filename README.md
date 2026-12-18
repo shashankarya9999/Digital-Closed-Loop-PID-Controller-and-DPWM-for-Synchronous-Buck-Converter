@@ -21,7 +21,7 @@ An closed-loop digital voltage-mode controller written in Verilog HDL for a sync
 |Effective Max Duty Ratio|92%|
 |Soft-Start Ramp|64-step linear steps to ~125 mV scaled reference|
 
-*clk is the on-board system clock
+*clk is the on-board system clock (Here, 100 MHz)
 
 <br>
 
